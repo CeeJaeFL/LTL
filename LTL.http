@@ -1,0 +1,6 @@
+@LTL_HostAddress = http://localhost:5073
+
+GET {{LTL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
